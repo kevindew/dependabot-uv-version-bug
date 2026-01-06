@@ -1,0 +1,10 @@
+[project]
+name = "dependabot-uv-version-bug"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiobotocore>=3.1.0",
+    "botocore>=1.42.19",
+]
